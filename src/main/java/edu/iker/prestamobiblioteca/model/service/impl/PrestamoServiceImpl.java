@@ -1,6 +1,7 @@
 package edu.iker.prestamobiblioteca.model.service.impl;
 
 import java.util.List;
+import java.util.Optional;
 
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Service;
@@ -21,8 +22,14 @@ public class PrestamoServiceImpl implements IPrestamoService {
     public List<Prestamo> listarPrestamos() {
         List<Prestamo> prestamos = prestamoRepo.findAll();
         
+
+
+        
+
+        
         
         for (Prestamo p: prestamos){
+
 
 
 
@@ -37,6 +44,21 @@ public class PrestamoServiceImpl implements IPrestamoService {
     @Override
     public void eliminarPrestamos(Long id) {
         prestamoRepo.deleteById(id);
+    }
+
+    @Override
+    public Optional<Prestamo> crearPrestamo() {
+        throw new UnsupportedOperationException("Unimplemented method 'crearPrestamo'");
+    }
+
+    @Override
+    public Optional<Prestamo> buscarPrestamoPorId(Long id) {
+        throw new UnsupportedOperationException("Unimplemented method 'buscarPrestamoPorId'");
+    }
+
+    @Override
+    public Optional<Prestamo> actualizarPrestamo(Long id) {
+        throw new UnsupportedOperationException("Unimplemented method 'actualizarPrestamo'");
     }
     
 }
