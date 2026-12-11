@@ -21,7 +21,7 @@ public class PrestamoServiceImpl implements IPrestamoService {
     @Transactional(readOnly = true)
     public List<Prestamo> listarPrestamos() {
         List<Prestamo> prestamos = prestamoRepo.findAll();
-        
+
 
 
         
@@ -42,21 +42,26 @@ public class PrestamoServiceImpl implements IPrestamoService {
     }
 
     @Override
+    @Transactional
     public void eliminarPrestamos(Long id) {
         prestamoRepo.deleteById(id);
+
     }
 
     @Override
+    @Transactional
     public Optional<Prestamo> crearPrestamo() {
         throw new UnsupportedOperationException("Unimplemented method 'crearPrestamo'");
     }
 
     @Override
+    @Transactional
     public Optional<Prestamo> buscarPrestamoPorId(Long id) {
         throw new UnsupportedOperationException("Unimplemented method 'buscarPrestamoPorId'");
     }
 
     @Override
+    @Transactional
     public Optional<Prestamo> actualizarPrestamo(Long id) {
         throw new UnsupportedOperationException("Unimplemented method 'actualizarPrestamo'");
     }
