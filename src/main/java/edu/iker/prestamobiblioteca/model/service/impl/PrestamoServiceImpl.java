@@ -21,6 +21,7 @@ public class PrestamoServiceImpl implements IPrestamoService {
     @Transactional(readOnly = true)
     public List<Prestamo> listarPrestamos() {
         List<Prestamo> prestamos = prestamoRepo.findAll();
+        
 
 
 
